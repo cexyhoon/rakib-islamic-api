@@ -26,6 +26,7 @@ app.use("/api", (req, res, next) => {
 app.use("/api/hadis", require("./api/hadis"));
 app.use("/api/quran", require("./api/quran"));
 app.use("/api/ask", require("./api/ask"));
+app.use("/api/prayer-times", require("./api/prayer-times"));
 
 app.get("/", (req, res) => {
   res.json({
